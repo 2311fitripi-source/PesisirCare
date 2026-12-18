@@ -1,0 +1,197 @@
+.app-dashboard-body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow-x: hidden;
+}
+
+.app-dashboard-body > .dashboard-shell {
+  display: flex;
+  flex: 1 0 auto;
+  align-items: stretch;
+  width: 100%;
+  min-width: 0;
+  min-height: calc(100vh - 96px);
+  min-height: calc(100svh - 96px);
+}
+
+.app-dashboard-body > .dashboard-shell > .sidebar {
+  flex: 0 0 250px;
+  width: 250px;
+  height: calc(100vh - 96px);
+  height: calc(100svh - 96px);
+  align-self: flex-start;
+  position: sticky;
+  top: 0;
+}
+
+.app-dashboard-body .dashboard-main,
+.app-dashboard-body .notification-main {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 28px clamp(28px, 2.5vw, 36px) 36px;
+}
+
+.app-dashboard-body .dashboard-top {
+  margin-bottom: 20px;
+}
+
+.app-dashboard-body .dashboard-top h1,
+.app-dashboard-body .notification-heading h1 {
+  font-size: 26px;
+}
+
+.app-dashboard-body .stat-grid {
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.app-dashboard-body .stat-grid article {
+  padding: 16px;
+  gap: 12px;
+}
+
+.app-dashboard-body .stat-grid b {
+  font-size: 25px;
+}
+
+.app-dashboard-body .stat-icon {
+  width: 42px;
+  height: 42px;
+}
+
+.app-dashboard-body .panel {
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.app-dashboard-body .panel h2 {
+  font-size: 17px;
+}
+
+.app-dashboard-body .panel input,
+.app-dashboard-body .panel select,
+.app-dashboard-body .panel textarea,
+.app-dashboard-body .form-field input,
+.app-dashboard-body .form-field select,
+.app-dashboard-body .form-field textarea {
+  min-height: 44px;
+  padding: 10px 12px;
+}
+
+.app-dashboard-body .panel textarea,
+.app-dashboard-body .form-field textarea {
+  min-height: 96px;
+}
+
+.app-dashboard-body .btn {
+  min-height: 42px;
+  padding: 10px 15px;
+}
+
+.app-dashboard-body th,
+.app-dashboard-body td {
+  padding: 10px;
+}
+
+.app-dashboard-body .empty-state,
+.app-dashboard-body .notification-empty {
+  padding: 32px 20px;
+}
+
+.app-dashboard-body > .footer {
+  flex: 0 0 auto;
+  flex-direction: row;
+  justify-content: space-between;
+  min-height: 0;
+  padding: 24px clamp(24px, 2.5vw, 36px);
+  align-items: center;
+  gap: 18px;
+  font-size: 13px;
+}
+
+.app-dashboard-body > .footer p {
+  margin: 3px 0 0;
+}
+
+@media (min-width: 701px) and (max-width: 1100px) {
+  .app-dashboard-body > .dashboard-shell > .sidebar {
+    flex-basis: 220px;
+    width: 220px;
+    left: auto;
+    z-index: auto;
+    transition: none;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .app-dashboard-body .sidebar-close {
+    display: none;
+  }
+
+  .app-dashboard-body .sidebar a:not(.brand) {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .app-dashboard-body .dashboard-main,
+  .app-dashboard-body .notification-main {
+    padding-right: 28px;
+    padding-left: 28px;
+  }
+
+  .app-dashboard-body .mobile-menu-button {
+    display: none !important;
+  }
+}
+
+@media (max-width: 700px) {
+  .app-dashboard-body > .dashboard-shell {
+    flex-direction: column;
+    min-height: calc(100vh - 108px);
+    min-height: calc(100svh - 108px);
+  }
+
+  .app-dashboard-body > .dashboard-shell > .sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    z-index: 80;
+    width: 280px;
+    height: 100vh;
+    height: 100dvh;
+    flex-basis: auto;
+    transition: left .25s ease;
+  }
+
+  .app-dashboard-body .dashboard-shell.drawer-open > .sidebar {
+    left: 0;
+  }
+
+  .app-dashboard-body .dashboard-shell > .backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 70;
+  }
+
+  .app-dashboard-body .dashboard-shell.drawer-open > .backdrop {
+    display: block;
+  }
+
+  .app-dashboard-body .dashboard-main,
+  .app-dashboard-body .notification-main {
+    padding: 18px 16px 28px;
+  }
+
+  .app-dashboard-body .dashboard-top h1,
+  .app-dashboard-body .notification-heading h1 {
+    font-size: 24px;
+  }
+
+  .app-dashboard-body > .footer {
+    padding: 16px 18px;
+    gap: 12px;
+    font-size: 12px;
+  }
+}

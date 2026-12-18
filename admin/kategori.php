@@ -1,0 +1,7 @@
+<?php
+require dirname(__DIR__).'/config/app.php';require dirname(__DIR__).'/config/database.php';require dirname(__DIR__).'/includes/functions.php';require dirname(__DIR__).'/includes/csrf.php';require dirname(__DIR__).'/includes/auth.php';
+$user=require_role(['administrator']);$role='administrator';
+if($_SERVER['REQUEST_METHOD']==='POST'){verify_csrf();$nama=trim($_POST['nama']??'');$desc=trim($_POST['deskripsi']??'');if($nama)$pdo->prepare("INSERT INTO categories(nama_kategori,deskripsi) VALUES(?,?)")->execute([$nama,$desc]);}
+$cats=$pdo->query("SELECT * FROM categories ORDER BY nama_kategori")->fetchAll();$pageTitle='Kategori';require dirname(__DIR__).'/includes/header.php';
+?>
+<div class="dashboard-shell"><?php require dirname(__DIR__).'/includes/sidebar.php';?><main class="dashboard-main"><div class="dashboard-top"><h1>Kategori Sampah</h1></div><section class="panel form-panel"><form method="post"><?=csrf_field()?> <label>Nama Kategori<input name="nama" required></label><label>Deskripsi<input name="deskripsi"></label><button class="btn btn-primary">Tambah</button></form></section><section class="panel"><div class="table-wrap"><table><thead><tr><th>Kategori</th><th>Deskripsi</th></tr></thead><tbody><?php foreach($cats as$c):?><tr><td><?=e($c['nama_kategori'])?></td><td><?=e($c['deskripsi'])?></td></tr><?php endforeach?></tbody></table></div></section></main></div><?php require dirname(__DIR__).'/includes/footer.php';?>

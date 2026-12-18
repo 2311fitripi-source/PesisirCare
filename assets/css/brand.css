@@ -1,0 +1,25 @@
+.brand-logo {
+  display: block;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 auto;
+  object-fit: contain;
+  object-position: center;
+}
+
+.sidebar-brand .brand-logo {
+  width: 42px;
+  height: 42px;
+}
+
+.auth-card .brand-logo {
+  width: 56px;
+  height: 56px;
+}
+
+@media (max-width: 600px) {
+  .public-header .brand-logo {
+    width: 40px;
+    height: 40px;
+  }
+}

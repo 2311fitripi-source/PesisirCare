@@ -1,0 +1,30 @@
+/uploads/*
+!/uploads/reports/.gitkeep
+!/uploads/evidence/.gitkeep
+
+
+# Environment dan informasi rahasia
+.env
+.env.*
+!.env.example
+
+# Log dan file sementara
+*.log
+tmp/
+temp/
+cache/
+
+# File backup
+*.bak
+*.tmp
+
+# File sistem
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Folder editor
+.vscode/
+
+# Konfigurasi database lokal
+/config/database.php

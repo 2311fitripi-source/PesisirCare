@@ -1,0 +1,8 @@
+<?php
+require dirname(__DIR__).'/config/app.php';require dirname(__DIR__).'/config/database.php';require dirname(__DIR__).'/includes/functions.php';require dirname(__DIR__).'/includes/auth.php';
+$user=require_role(['administrator']);$role='administrator';$id=(int)($_GET['id']??0);
+$s=$pdo->prepare("SELECT r.*,u.nama pelapor,c.nama_kategori FROM reports r JOIN users u ON u.id=r.user_id JOIN categories c ON c.id=r.category_id WHERE r.id=?");$s->execute([$id]);$r=$s->fetch();if(!$r){http_response_code(404);exit('Laporan tidak ditemukan.');}
+$h=$pdo->prepare("SELECT h.*,u.nama FROM status_history h JOIN users u ON u.id=h.user_id WHERE h.report_id=? ORDER BY h.created_at");$h->execute([$id]);$history=$h->fetchAll();
+$pageTitle='Detail Laporan';require dirname(__DIR__).'/includes/header.php';
+?>
+<div class="dashboard-shell"><?php require dirname(__DIR__).'/includes/sidebar.php';?><main class="dashboard-main"><div class="dashboard-top"><h1><?=e($r['nomor_laporan'])?></h1></div><section class="panel detail-grid"><?php if($r['foto']):?><img class="detail-image" src="/PesisirCare/uploads/reports/<?=e(rawurlencode($r['foto']))?>"><?php endif?><div><h2><?=e($r['judul'])?></h2><dl><dt>Pelapor</dt><dd><?=e($r['pelapor'])?></dd><dt>Kategori</dt><dd><?=e($r['nama_kategori'])?></dd><dt>Lokasi</dt><dd><?=e($r['lokasi'])?></dd><dt>Status</dt><dd><?=e($r['status'])?></dd><dt>Deskripsi</dt><dd><?=e($r['deskripsi'])?></dd></dl></div></section><section class="panel"><h2>Riwayat Status</h2><ul><?php foreach($history as$v):?><li><?=e($v['status_baru'])?> oleh <?=e($v['nama'])?> — <?=e($v['catatan'])?></li><?php endforeach?></ul></section></main></div><?php require dirname(__DIR__).'/includes/footer.php';?>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi kegiatan pembersihan pantai PesisirCare</title>
+  <desc id="desc">Pantai, laut, pohon kelapa, dan orang membersihkan sampah.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bfe8ef"/><stop offset="1" stop-color="#edf8f5"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#69c8d2"/><stop offset="1" stop-color="#168ba8"/></linearGradient>
+  </defs>
+  <rect width="1400" height="720" fill="url(#sky)"/>
+  <circle cx="1110" cy="118" r="64" fill="#f8cf65"/>
+  <g fill="#fff" opacity=".9"><ellipse cx="190" cy="145" rx="58" ry="19"/><ellipse cx="230" cy="138" rx="44" ry="27"/><ellipse cx="820" cy="115" rx="58" ry="18"/><ellipse cx="855" cy="108" rx="40" ry="25"/><ellipse cx="510" cy="235" rx="52" ry="17"/><ellipse cx="548" cy="225" rx="36" ry="23"/></g>
+  <path d="M0 395 Q210 350 420 395T840 395T1260 395T1680 395V720H0Z" fill="#55b8c8" opacity=".25"/>
+  <path d="M0 420 Q180 390 360 420T720 420T1080 420T1440 420V720H0Z" fill="url(#sea)"/>
+  <path d="M0 470 Q200 430 400 470T800 470T1200 470T1600 470" fill="none" stroke="#fff" stroke-width="16" opacity=".65"/>
+  <path d="M0 520 Q240 480 480 520T960 520T1440 520V720H0Z" fill="#efb58d"/>
+  <path d="M0 590 Q250 530 500 590T1000 590T1500 590V720H0Z" fill="#e6a47e"/>
+  <!-- left palms -->
+  <g><path d="M115 680 Q132 445 190 250" fill="none" stroke="#80543d" stroke-width="31"/><path d="M190 250 Q92 125 28 130Q92 182 190 250" fill="#567d43"/><path d="M190 250 Q112 105 125 58Q166 145 190 250" fill="#71934d"/><path d="M190 250 Q224 100 292 74Q250 160 190 250" fill="#557b43"/><path d="M190 250 Q310 130 364 152Q280 188 190 250" fill="#75984b"/><path d="M190 250 Q86 210 35 240Q111 264 190 250" fill="#66894a"/></g>
+  <g transform="translate(-35 90) scale(.72)"><path d="M115 680 Q132 445 190 250" fill="none" stroke="#80543d" stroke-width="31"/><path d="M190 250 Q92 125 28 130Q92 182 190 250" fill="#698d49"/><path d="M190 250 Q112 105 125 58Q166 145 190 250" fill="#7f9d54"/><path d="M190 250 Q224 100 292 74Q250 160 190 250" fill="#668947"/></g>
+  <!-- right palms -->
+  <g><path d="M1288 680 Q1268 430 1205 240" fill="none" stroke="#80543d" stroke-width="32"/><path d="M1205 240 Q1110 115 1040 124Q1118 174 1205 240" fill="#557d43"/><path d="M1205 240 Q1195 88 1228 48Q1252 140 1205 240" fill="#71934d"/><path d="M1205 240 Q1280 90 1354 90Q1310 170 1205 240" fill="#557b43"/><path d="M1205 240 Q1328 150 1388 180Q1298 210 1205 240" fill="#75984b"/><path d="M1205 240 Q1090 196 1032 232Q1120 252 1205 240" fill="#66894a"/></g>
+  <!-- cleaner left -->
+  <g>
+    <circle cx="300" cy="376" r="31" fill="#b66f51"/><path d="M270 376q30-50 64-13l-5 20q-33-17-59-7" fill="#644d3f"/>
+    <path d="M260 405q45-20 83 3l32 112H228Z" fill="#db5a45"/><path d="M245 415l-55 82" stroke="#b66f51" stroke-width="18" stroke-linecap="round"/>
+    <path d="M345 420l60 62" stroke="#b66f51" stroke-width="18" stroke-linecap="round"/>
+    <path d="M250 520h105l-13 102h-58Z" fill="#8b9b73"/><path d="M285 615l-28 75M340 615l35 75" stroke="#70533d" stroke-width="22" stroke-linecap="round"/>
+  </g>
+  <!-- cleaner center -->
+  <g>
+    <circle cx="615" cy="354" r="34" fill="#b66f51"/><path d="M581 350q30-55 69-18l-4 25q-33-20-65-7" fill="#31566b"/>
+    <path d="M566 390q50-25 100 2l18 145H542Z" fill="#ef773e"/><path d="M552 420l-65 88" stroke="#b66f51" stroke-width="19" stroke-linecap="round"/><path d="M674 419l54 86" stroke="#b66f51" stroke-width="19" stroke-linecap="round"/>
+    <path d="M554 530h120l-12 94H570Z" fill="#d5bc91"/><path d="M580 620l-24 70M650 620l35 70" stroke="#70533d" stroke-width="24" stroke-linecap="round"/>
+  </g>
+  <!-- cleaner right -->
+  <g>
+    <circle cx="1090" cy="360" r="34" fill="#b66f51"/><path d="M1056 354q28-55 70-18l-2 26q-34-19-68-8" fill="#6c4b39"/>
+    <path d="M1042 395q49-23 96 2l28 150h-148Z" fill="#66a56c"/><path d="M1028 420l-75 88" stroke="#b66f51" stroke-width="19" stroke-linecap="round"/><path d="M1138 430l70 76" stroke="#b66f51" stroke-width="19" stroke-linecap="round"/>
+    <path d="M1040 540h120l-10 82h-96Z" fill="#66553f"/><path d="M1070 618l-20 72M1134 618l32 72" stroke="#70533d" stroke-width="24" stroke-linecap="round"/>
+  </g>
+  <!-- bags -->
+  <g fill="#33465f"><path d="M430 560q-48 0-60 74l18 86h105l20-84q-13-76-83-76Z"/><path d="M774 495q-50 0-63 82l22 143h102l25-143q-12-82-86-82Z"/><path d="M890 530q-45 0-56 70l18 120h93l20-120q-13-70-75-70Z"/></g>
+  <g fill="#fff" opacity=".9"><rect x="150" y="650" width="48" height="24" rx="5"/><rect x="950" y="650" width="55" height="22" rx="4"/><circle cx="520" cy="652" r="8"/><circle cx="1210" cy="640" r="7"/></g>
+  <!-- rake -->
+  <path d="M1138 470L1270 610" stroke="#56635e" stroke-width="13" stroke-linecap="round"/><path d="M1260 600l55 28M1260 600l35 45M1260 600l15 52M1260 600l-4 53" stroke="#56635e" stroke-width="9" stroke-linecap="round"/>
+  <!-- foreground trash -->
+  <g fill="#f8faf7"><path d="M70 624h62l-8 28H80Z"/><path d="M660 674l55-12 10 28-61 8Z"/><path d="M830 625l48-8 8 28-50 7Z"/></g>
+</svg>
